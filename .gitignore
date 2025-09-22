@@ -1,0 +1,19 @@
+# Unity
+Library/
+Temp/
+Obj/
+Builds/
+Logs/
+Packages/
+.unitypackage
+.vs/
+.idea/
+# Unity-generated
+*.unityproj
+*.suo
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.meta
